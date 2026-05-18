@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OSINT Toolkit</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="app">
+        <header class="topbar">
+            <div class="logo">OSINT TOOLKIT</div>
+            <div class="subtitle">intelligence dashboard</div>
+        </header>
+
+        <main class="container">
+
+            <section class="card">
+                <h2>Username Search</h2>
+                <p class="desc">Check username presence across platforms</p>
+                <div class="input-group">
+                    <input type="text" id="usernameInput" placeholder="Enter username..." />
+                    <button onclick="searchUsername()">Search</button>
+                </div>
+                <div id="usernameResults" class="results"></div>
+            </section>
+
+            <section class="card">
+                <h2>Metadata Checker</h2>
+                <p class="desc">Upload a file to inspect basic metadata</p>
+                <input type="file" id="fileInput" />
+                <button onclick="checkMetadata()">Analyze</button>
+                <div id="metadataResults" class="results"></div>
+            </section>
+
+            <section class="card">
+                <h2>IP Information</h2>
+                <p class="desc">Get basic information about an IP address</p>
+                <div class="input-group">
+                    <input type="text" id="ipInput" placeholder="Enter IP address..." />
+                    <button onclick="lookupIP()">Lookup</button>
+                </div>
+                <div id="ipResults" class="results"></div>
+            </section>
+
+            <section class="card">
+                <h2>Hash Generator</h2>
+                <p class="desc">Generate hash from text input</p>
+                <div class="input-group">
+                    <input type="text" id="hashInput" placeholder="Enter text..." />
+                    <button onclick="generateHash()">Generate</button>
+                </div>
+                <div id="hashResults" class="results"></div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <p>built for learning purposes</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
